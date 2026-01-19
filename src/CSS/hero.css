@@ -1,0 +1,42 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px;
+  background-color: #EED6E8;
+}
+.heroimage {
+  flex: 1;
+  display: flex;
+ justify-content: end;
+}
+
+.heroimage img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: #3f3b3b 2px 4px 6px;
+}
+.herotext {
+  max-width: 500px;
+}
+
+.herotext h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.herotext p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.herotext button {
+  background-color: #B67BAF;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 20px;
+  cursor: pointer;
+  box-shadow: #3a3838 2px 4px 6px;
+}
