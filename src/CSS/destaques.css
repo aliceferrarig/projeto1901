@@ -1,0 +1,53 @@
+.destaquescontainer {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.titledestaques {
+    padding: 20px;
+  color: #bd59ae;
+  font-size: 26px;
+  margin-bottom: 30px;
+  font-family: Verdana, sans-serif;
+  text-align: center;
+}
+
+.destaquescoluna {
+  width: 50%;
+}
+
+.listadestaques {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.carddestaque {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 140px;
+  font-size: 14px;
+  color: #000000;
+  
+}
+
+.icondestaque {
+  width: 90px;
+  height: 90px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.icondestaque img {
+  width: 55px;
+  height: auto;
+}

@@ -13,7 +13,7 @@ function Header() {
             alt="Logo do pet shop"
             className="logoheader"
           />
-          <span className="logotext">Pet Shop</span>
+          <span className="logotext">Patinhas & Cia</span>
         </div>
 
         {/* menu de navegação (âncoras) */}
