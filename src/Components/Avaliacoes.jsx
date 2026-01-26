@@ -29,7 +29,7 @@ function Avaliacoes() {
             Sempre compro para minha gata aqui. Ótimo atendimento e variedade.
           </p>
           <span className="avaliacaonome">– Fernanda Lima</span>
-          <div className="avaliacaostars">★★★★☆</div>
+          <div className="avaliacaostars">★★★★★</div>
         </div>
 
       </div>

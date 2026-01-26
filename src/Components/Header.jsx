@@ -1,12 +1,10 @@
 import "../CSS/header.css";
+import { Link } from "react-router-dom";
 
 function Header() {
   return (
-    // header principal do site
     <header id="header" className="headerstyle">
       <div className="headercontainer">
-        
-        {/* logo e nome*/}
         <div className="headerlogocontainer">
           <img
             src="/img/pet shop logo.avif"
@@ -16,15 +14,15 @@ function Header() {
           <span className="logotext">Patinhas & Cia</span>
         </div>
 
-        {/* menu de navegação (âncoras) */}
         <nav className="navmenu">
-          <a href="#header" className="navlink">Início</a>
-          <a href="#cardapio" className="navlink">Produtos</a>
-          <a href="#historia" className="navlink">Sobre Nós</a>
-          <a href="#mapa" className="navlink">Localização</a>
-          <a href="#contato" className="navlink">Contato</a>
+          <Link className="navlink" to="/">Home</Link>
+          <Link className="navlink" to="/destaques">Destaques</Link>
+          <Link className="navlink" to="/pageprodutos">Produtos</Link>
+          <Link className="navlink" to="/avaliacoes">Avaliações</Link>
+          <Link className="navlink" to="/historiamissao">História</Link>
+          <Link className="navlink" to="/ondeestamos">Onde Estamos</Link>
+          <Link className="navlink" to="/faleconosco">Contato</Link>
         </nav>
-
       </div>
     </header>
   );

@@ -35,7 +35,7 @@ function Destaques() {
             <div className="icondestaque">
               <img src="/img/acessorios.jpg" alt="" />
             </div>
-            <p>Acessórios de alimentação</p>
+            <p>Acessórios</p>
           </div>
 
         </div>

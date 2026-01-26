@@ -1,35 +1,33 @@
-import Header from './Components/Header.jsx'
-import "../src/CSS/global.css"
-import Hero from './Components/Hero.jsx'
-import Pageprodutos from './Components/Pageprodutos.jsx'
-import HistoriaMissao from './Components/Historiamissao.jsx'
-import Destaques from './Components/Destaques.jsx'
-import Ondeestamos from './Components/Ondeestamos.jsx'
-import Faleconosco from './Components/Faleconosco.jsx'
-import Footer from './Components/Footer.jsx'
-import Avaliacoes from './Components/Avaliacoes.jsx'
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
+import Header from "./Components/Header";
+import Hero from "./Components/Hero";
+import Destaques from "./Components/Destaques";
+import Pageprodutos from "./Components/Pageprodutos";
+import Avaliacoes from "./Components/Avaliacoes";
+import Historiamissao from "./Components/Historiamissao";
+import Ondeestamos from "./Components/Ondeestamos";
+import Faleconosco from "./Components/Faleconosco";
+import Footer from "./Components/Footer";
 
 function App() {
   return (
-    <div>
-    <div>
-      <Header /> 
-    </div>
-    <div>
-      <Hero />
-      <Destaques />
-    <Pageprodutos />
-    <Avaliacoes />
-<HistoriaMissao />
-<Ondeestamos />
-<Faleconosco />
-    </div>
-    <div>
+    <BrowserRouter>
+      <Header />
+
+      <Routes>
+        <Route path="/" element={<Hero />} />
+        <Route path="/destaques" element={<Destaques />} />
+        <Route path="/pageprodutos" element={<Pageprodutos />} />
+        <Route path="/avaliacoes" element={<Avaliacoes />} />
+        <Route path="/historiamissao" element={<Historiamissao />} />
+        <Route path="/ondeestamos" element={<Ondeestamos />} />
+        <Route path="/faleconosco" element={<Faleconosco />} />
+      </Routes>
+
       <Footer />
-    </div>
-    </div>
-  )
+    </BrowserRouter>
+  );
 }
 
-export default App
+export default App;
